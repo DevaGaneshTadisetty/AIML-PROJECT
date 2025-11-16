@@ -1,0 +1,13 @@
+sample_rate: 16000
+vad:
+  frame_length_ms: 30
+  threshold: 0.5
+separation:
+  model: "stub"
+speaker_embed:
+  threshold: 0.7
+asr:
+  model: "stub"
+streaming:
+  chunk_size_s: 1.0
+  chunk_overlap_s: 0.5
